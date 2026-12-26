@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 295" width="100%" role="img" aria-label="Lucky Chelani Builder Timeline 2023 to 2026">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="35%" stop-color="#34D399"/>
+      <stop offset="70%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+
+    @keyframes railFlow {
+      to { stroke-dashoffset: -40; }
+    }
+    @keyframes nodePing {
+      0% { r: 8; opacity: 0.9; }
+      100% { r: 19; opacity: 0; }
+    }
+    .rail-dash { stroke-dasharray: 8 12; animation: railFlow 2.2s linear infinite; }
+    .ping-1 { animation: nodePing 2.8s ease-out infinite; }
+    .ping-2 { animation: nodePing 2.8s ease-out infinite 0.7s; }
+    .ping-3 { animation: nodePing 2.8s ease-out infinite 1.4s; }
+    .ping-4 { animation: nodePing 2.8s ease-out infinite 2.1s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rail-dash, .ping-1, .ping-2, .ping-3, .ping-4 { animation: none !important; }
+    }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="8" y="8" width="1184" height="279" rx="20" fill="url(#bg)" stroke="#233044" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <text x="44" y="44" class="font-mono" font-size="11.5" font-weight="700" fill="#818CF8" letter-spacing="1.4">ENGINEERING JOURNEY</text>
+  <text x="44" y="72" class="font-sans" font-size="21" font-weight="700" fill="#F8FAFC">From Core Foundations to Production Mobile, Full-Stack &amp; Open Source</text>
+
+  <!-- Timeline Track (exact centers: 174, 458, 742, 1026) -->
+  <line x1="174" y1="128" x2="1026" y2="128" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="174" y1="128" x2="1026" y2="128" stroke="url(#railGrad)" stroke-width="2.5" stroke-linecap="round" class="rail-dash"/>
+
+  <!-- Traveling Energy Comet -->
+  <circle cy="128" r="4.5" fill="#F8FAFC">
+    <animate attributeName="cx" values="174;1026;174" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;1;0.95;0.35" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Milestone 1: 2023 (x=44, w=260 -> cx=130 -> global 174) -->
+  <g transform="translate(44, 104)">
+    <circle class="ping-1" cx="130" cy="24" r="8" fill="none" stroke="#94A3B8" stroke-width="1.6"/>
+    <circle cx="130" cy="24" r="8" fill="#0F172A" stroke="#94A3B8" stroke-width="2.5"/>
+    <text x="130" y="4" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#94A3B8">2023</text>
+    <rect x="0" y="48" width="260" height="108" rx="12" fill="#0E1526" stroke="#1E293B"/>
+    <text x="16" y="72" class="font-sans" font-size="13.5" font-weight="700" fill="#F1F5F9">CS &amp; Web Foundations</text>
+    <text x="16" y="93" class="font-sans" font-size="11.5" fill="#94A3B8">Started B.E. in CSBS @ SOIT RGPV</text>
+    <text x="16" y="111" class="font-sans" font-size="11.5" fill="#94A3B8">Mastered C, C++, Java, HTML &amp; CSS</text>
+    <text x="16" y="136" class="font-mono" font-size="10.5" fill="#64748B">First portfolio &amp; web repos</text>
+  </g>
+
+  <!-- Milestone 2: 2024 (x=328, w=260 -> cx=130 -> global 458) -->
+  <g transform="translate(328, 104)">
+    <circle class="ping-2" cx="130" cy="24" r="8" fill="none" stroke="#34D399" stroke-width="1.6"/>
+    <circle cx="130" cy="24" r="8" fill="#0F172A" stroke="#34D399" stroke-width="2.5"/>
+    <text x="130" y="4" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#34D399">2024</text>
+    <rect x="0" y="48" width="260" height="108" rx="12" fill="#0C1B1A" stroke="#115E59"/>
+    <text x="16" y="72" class="font-sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Android, OSS &amp; Hackathons</text>
+    <text x="16" y="93" class="font-sans" font-size="11.5" fill="#94A3B8">Shipped FlimX, AIBuddy, Veerangana</text>
+    <text x="16" y="111" class="font-sans" font-size="11.5" fill="#94A3B8">GSSoC &amp; SSoC Contributor</text>
+    <text x="16" y="136" class="font-mono" font-size="10.5" fill="#34D399">Winner — Build-a-thon (Blockchain)</text>
+  </g>
+
+  <!-- Milestone 3: 2025 (x=612, w=260 -> cx=130 -> global 742) -->
+  <g transform="translate(612, 104)">
+    <circle class="ping-3" cx="130" cy="24" r="8" fill="none" stroke="#818CF8" stroke-width="1.6"/>
+    <circle cx="130" cy="24" r="8" fill="#0F172A" stroke="#818CF8" stroke-width="2.5"/>
+    <text x="130" y="4" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#818CF8">2025</text>
+    <rect x="0" y="48" width="260" height="108" rx="12" fill="#111428" stroke="#3730A3"/>
+    <text x="16" y="72" class="font-sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Full-Stack, Web3 &amp; ML</text>
+    <text x="16" y="93" class="font-sans" font-size="11.5" fill="#94A3B8">TypeScript, React, Express &amp; Mongo</text>
+    <text x="16" y="111" class="font-sans" font-size="11.5" fill="#94A3B8">Solidity smart contracts (TrustFi)</text>
+    <text x="16" y="136" class="font-mono" font-size="10.5" fill="#A5B4FC">Python ML + Cloud deployments</text>
+  </g>
+
+  <!-- Milestone 4: 2026 (x=896, w=260 -> cx=130 -> global 1026) -->
+  <g transform="translate(896, 104)">
+    <circle class="ping-4" cx="130" cy="24" r="8" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+    <circle cx="130" cy="24" r="8" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+    <text x="130" y="4" text-anchor="middle" class="font-mono" font-size="12" font-weight="700" fill="#38BDF8">2026</text>
+    <rect x="0" y="48" width="260" height="108" rx="12" fill="#0D182B" stroke="#1D4ED8"/>
+    <text x="16" y="72" class="font-sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Packages &amp; Real-Time Systems</text>
+    <text x="16" y="93" class="font-sans" font-size="11.5" fill="#94A3B8">Published indian_input_formatter</text>
+    <text x="16" y="111" class="font-sans" font-size="11.5" fill="#94A3B8">Built scribble, farmer_ai &amp; Trovia</text>
+    <text x="16" y="136" class="font-mono" font-size="10.5" fill="#38BDF8">Flutter + Socket.IO + Razorpay</text>
+  </g>
+</svg>

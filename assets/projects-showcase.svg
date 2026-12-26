@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="100%" role="img" aria-label="System Architecture Blueprints of Featured Projects">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+
+    @keyframes streamDown {
+      to { stroke-dashoffset: -24; }
+    }
+    @keyframes pulseNode {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    .pipe { stroke-dasharray: 5 7; animation: streamDown 1.2s linear infinite; }
+    .node-glow { animation: pulseNode 2.5s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pipe, .node-glow { animation: none !important; }
+    }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="8" y="8" width="1184" height="394" rx="20" fill="url(#bg)" stroke="#233044" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <text x="42" y="44" class="font-mono" font-size="11.5" font-weight="700" fill="#34D399" letter-spacing="1.4">SYSTEM ARCHITECTURE SPOTLIGHT</text>
+  <text x="42" y="72" class="font-sans" font-size="22" font-weight="700" fill="#F8FAFC">How Flagship Projects Work Under the Hood</text>
+
+  <!-- BLUEPRINT 1: indian_input_formatter -->
+  <g transform="translate(42, 94)">
+    <rect x="0" y="0" width="356" height="284" rx="14" fill="#0B1324" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="20" y="28" class="font-mono" font-size="12.5" font-weight="700" fill="#38BDF8">indian_input_formatter</text>
+    <rect x="242" y="13" width="96" height="22" rx="11" fill="#102943"/>
+    <text x="290" y="28" text-anchor="middle" class="font-mono" font-size="10" font-weight="700" fill="#38BDF8">PUB.DEV PKG</text>
+
+    <!-- Step 1 -->
+    <rect x="20" y="48" width="316" height="44" rx="9" fill="#111C33" stroke="#1E293B"/>
+    <circle class="node-glow" cx="38" cy="70" r="4" fill="#38BDF8"/>
+    <text x="52" y="66" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">1. Keystroke &amp; Paste Stream</text>
+    <text x="52" y="82" class="font-mono" font-size="10.5" fill="#94A3B8">Aadhaar • PAN • GSTIN • UPI • INR</text>
+
+    <!-- Connector 1->2 -->
+    <line x1="178" y1="92" x2="178" y2="114" stroke="#38BDF8" stroke-width="2" class="pipe"/>
+
+    <!-- Step 2 -->
+    <rect x="20" y="114" width="316" height="48" rx="9" fill="#111C33" stroke="#1E293B"/>
+    <circle class="node-glow" cx="38" cy="138" r="4" fill="#38BDF8"/>
+    <text x="52" y="134" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">2. Cursor-Safe Formatter Engine</text>
+    <text x="52" y="151" class="font-mono" font-size="10.5" fill="#94A3B8">Preserves caret on mid-edits &amp; deletes</text>
+
+    <!-- Connector 2->3 -->
+    <line x1="178" y1="162" x2="178" y2="184" stroke="#34D399" stroke-width="2" class="pipe"/>
+
+    <!-- Step 3 -->
+    <rect x="20" y="184" width="316" height="48" rx="9" fill="#111C33" stroke="#1E293B"/>
+    <circle class="node-glow" cx="38" cy="208" r="4" fill="#34D399"/>
+    <text x="52" y="204" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">3. Mathematical Validators</text>
+    <text x="52" y="221" class="font-mono" font-size="10.5" fill="#94A3B8">Verhoeff (Aadhaar) + Luhn Mod-36 (GSTIN)</text>
+
+    <!-- Outcome Pill -->
+    <rect x="20" y="244" width="316" height="26" rx="7" fill="#0F2537"/>
+    <text x="178" y="261" text-anchor="middle" class="font-mono" font-size="10.5" fill="#7DD3FC">0 Dependencies • Mobile, Desktop &amp; WASM</text>
+  </g>
+
+  <!-- BLUEPRINT 2: scribble -->
+  <g transform="translate(422, 94)">
+    <rect x="0" y="0" width="356" height="284" rx="14" fill="#101326" stroke="#3730A3" stroke-width="1.2"/>
+    <text x="20" y="28" class="font-mono" font-size="12.5" font-weight="700" fill="#818CF8">scribble (Multiplayer)</text>
+    <rect x="242" y="13" width="96" height="22" rx="11" fill="#1E1F46"/>
+    <text x="290" y="28" text-anchor="middle" class="font-mono" font-size="10" font-weight="700" fill="#A5B4FC">REAL-TIME</text>
+
+    <!-- Step 1 -->
+    <rect x="20" y="48" width="316" height="44" rx="9" fill="#171B36" stroke="#292F56"/>
+    <circle class="node-glow" cx="38" cy="70" r="4" fill="#818CF8"/>
+    <text x="52" y="66" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">1. Flutter CustomPaint Canvas</text>
+    <text x="52" y="82" class="font-mono" font-size="10.5" fill="#94A3B8">Lobby • Paint Screen • Color Picker</text>
+
+    <!-- Connector 1<->2 -->
+    <line x1="168" y1="92" x2="168" y2="114" stroke="#818CF8" stroke-width="2" class="pipe"/>
+    <line x1="188" y1="114" x2="188" y2="92" stroke="#38BDF8" stroke-width="2" class="pipe"/>
+
+    <!-- Step 2 -->
+    <rect x="20" y="114" width="316" height="48" rx="9" fill="#171B36" stroke="#292F56"/>
+    <circle class="node-glow" cx="38" cy="138" r="4" fill="#38BDF8"/>
+    <text x="52" y="134" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">2. Socket.IO Event Bus</text>
+    <text x="52" y="151" class="font-mono" font-size="10.5" fill="#94A3B8">Live stroke broadcast + word guesses</text>
+
+    <!-- Connector 2->3 -->
+    <line x1="178" y1="162" x2="178" y2="184" stroke="#818CF8" stroke-width="2" class="pipe"/>
+
+    <!-- Step 3 -->
+    <rect x="20" y="184" width="316" height="48" rx="9" fill="#171B36" stroke="#292F56"/>
+    <circle class="node-glow" cx="38" cy="208" r="4" fill="#34D399"/>
+    <text x="52" y="204" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">3. Express 5 + MongoDB Server</text>
+    <text x="52" y="221" class="font-mono" font-size="10.5" fill="#94A3B8">Room lifecycle, turn timer &amp; leaderboard</text>
+
+    <!-- Outcome Pill -->
+    <rect x="20" y="244" width="316" height="26" rx="7" fill="#1C1E42"/>
+    <text x="178" y="261" text-anchor="middle" class="font-mono" font-size="10.5" fill="#C7D2FE">Low-Latency Multiplayer Game Architecture</text>
+  </g>
+
+  <!-- BLUEPRINT 3: Trovia & TrustFi -->
+  <g transform="translate(802, 94)">
+    <rect x="0" y="0" width="356" height="284" rx="14" fill="#0D1917" stroke="#115E59" stroke-width="1.2"/>
+    <text x="20" y="28" class="font-mono" font-size="12.5" font-weight="700" fill="#34D399">Trovia &amp; TrustFi</text>
+    <rect x="236" y="13" width="102" height="22" rx="11" fill="#113128"/>
+    <text x="287" y="28" text-anchor="middle" class="font-mono" font-size="10" font-weight="700" fill="#34D399">WEB + WEB3</text>
+
+    <!-- Step 1 -->
+    <rect x="20" y="48" width="316" height="44" rx="9" fill="#112420" stroke="#1E3A34"/>
+    <circle class="node-glow" cx="38" cy="70" r="4" fill="#34D399"/>
+    <text x="52" y="66" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">1. React 19 / TypeScript + shadcn</text>
+    <text x="52" y="82" class="font-mono" font-size="10.5" fill="#94A3B8">Booking UI, QR Tickets, Trust Dashboard</text>
+
+    <!-- Connector 1->2 -->
+    <line x1="178" y1="92" x2="178" y2="114" stroke="#34D399" stroke-width="2" class="pipe"/>
+
+    <!-- Step 2 -->
+    <rect x="20" y="114" width="316" height="48" rx="9" fill="#112420" stroke="#1E3A34"/>
+    <circle class="node-glow" cx="38" cy="138" r="4" fill="#FBBF24"/>
+    <text x="52" y="134" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">2. Cloud Functions &amp; Smart Contracts</text>
+    <text x="52" y="151" class="font-mono" font-size="10.5" fill="#94A3B8">Razorpay Checkout  |  TrustScore.sol</text>
+
+    <!-- Connector 2->3 -->
+    <line x1="178" y1="162" x2="178" y2="184" stroke="#FBBF24" stroke-width="2" class="pipe"/>
+
+    <!-- Step 3 -->
+    <rect x="20" y="184" width="316" height="48" rx="9" fill="#112420" stroke="#1E3A34"/>
+    <circle class="node-glow" cx="38" cy="208" r="4" fill="#38BDF8"/>
+    <text x="52" y="204" class="font-sans" font-size="12.5" font-weight="600" fill="#F1F5F9">3. Firestore, ethers.js &amp; Vercel</text>
+    <text x="52" y="221" class="font-mono" font-size="10.5" fill="#94A3B8">Indexed rules, email hooks &amp; live deploy</text>
+
+    <!-- Outcome Pill -->
+    <rect x="20" y="244" width="316" height="26" rx="7" fill="#102C24"/>
+    <text x="178" y="261" text-anchor="middle" class="font-mono" font-size="10.5" fill="#6EE7B7">Production Web Apps &amp; Decentralized Trust</text>
+  </g>
+</svg>

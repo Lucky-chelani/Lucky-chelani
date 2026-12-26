@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="100%" role="img" aria-label="Lucky Chelani 4-Pillar Engineering Stack">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0E1525"/>
+    </linearGradient>
+    <linearGradient id="pipeH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="pipeV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -36; }
+    }
+    @keyframes hubPulse {
+      0%, 100% { r: 10; opacity: 0.9; }
+      50% { r: 14; opacity: 0.4; }
+    }
+    @keyframes badgeGlow {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    .flow-line { stroke-dasharray: 8 10; animation: dashFlow 1.6s linear infinite; }
+    .hub-ring { animation: hubPulse 2.4s ease-in-out infinite; }
+    .glow-dot { animation: badgeGlow 2.8s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .flow-line, .hub-ring, .glow-dot { animation: none !important; }
+    }
+  </style>
+
+  <!-- Outer Panel -->
+  <rect x="8" y="8" width="1184" height="434" rx="20" fill="url(#bg)" stroke="#233044" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <text x="44" y="46" class="font-mono" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.4">ENGINEERING STACK &amp; ARCHITECTURE</text>
+  <text x="44" y="74" class="font-sans" font-size="22" font-weight="700" fill="#F8FAFC">Four Connected Layers — From Mobile UI to Real-Time Cloud &amp; On-Chain</text>
+
+  <!-- Animated Inter-Layer Connectors -->
+  <line x1="580" y1="170" x2="620" y2="170" stroke="#1E293B" stroke-width="2"/>
+  <line x1="580" y1="350" x2="620" y2="350" stroke="#1E293B" stroke-width="2"/>
+  <line x1="312" y1="246" x2="312" y2="274" stroke="#1E293B" stroke-width="2"/>
+  <line x1="888" y1="246" x2="888" y2="274" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Central Hub Cross Pipes -->
+  <path d="M 580 170 C 600 170, 600 260, 600 260 C 600 260, 600 350, 620 350" fill="none" stroke="url(#pipeV)" stroke-width="2" class="flow-line"/>
+  <path d="M 620 170 C 600 170, 600 260, 600 260 C 600 260, 600 350, 580 350" fill="none" stroke="url(#pipeH)" stroke-width="2" class="flow-line"/>
+  <line x1="312" y1="246" x2="312" y2="274" stroke="#38BDF8" stroke-width="2" class="flow-line"/>
+  <line x1="888" y1="246" x2="888" y2="274" stroke="#34D399" stroke-width="2" class="flow-line"/>
+
+  <!-- Center Pulse Hub -->
+  <circle cx="600" cy="260" r="10" fill="none" stroke="#818CF8" stroke-width="1.8" class="hub-ring"/>
+  <circle cx="600" cy="260" r="5" fill="#818CF8"/>
+
+  <!-- PILLAR 1: Cross-Platform & Mobile -->
+  <g transform="translate(44, 94)">
+    <rect x="0" y="0" width="536" height="152" rx="14" fill="#0D1628" stroke="#1E3A5F" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="152" rx="2.5" fill="#38BDF8"/>
+    <circle class="glow-dot" cx="26" cy="26" r="5" fill="#38BDF8"/>
+    <text x="40" y="30" class="font-mono" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="0.8">01  CROSS-PLATFORM &amp; MOBILE</text>
+    <text x="516" y="30" text-anchor="end" class="font-mono" font-size="11" fill="#64748B">6 Platforms + WASM</text>
+
+    <!-- Chips Row 1 -->
+    <rect x="20" y="48" width="84" height="28" rx="7" fill="#13233C" stroke="#2563EB" stroke-opacity="0.4"/>
+    <text x="62" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Flutter</text>
+
+    <rect x="114" y="48" width="72" height="28" rx="7" fill="#13233C" stroke="#2563EB" stroke-opacity="0.4"/>
+    <text x="150" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Dart</text>
+
+    <rect x="196" y="48" width="92" height="28" rx="7" fill="#13233C" stroke="#2563EB" stroke-opacity="0.4"/>
+    <text x="242" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Provider</text>
+
+    <rect x="298" y="48" width="96" height="28" rx="7" fill="#13233C" stroke="#2563EB" stroke-opacity="0.4"/>
+    <text x="346" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">GoRouter</text>
+
+    <rect x="404" y="48" width="110" height="28" rx="7" fill="#13233C" stroke="#2563EB" stroke-opacity="0.4"/>
+    <text x="459" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">pub.dev Pkg</text>
+
+    <!-- Chips Row 2 -->
+    <rect x="20" y="84" width="112" height="28" rx="7" fill="#101C31" stroke="#1E293B"/>
+    <text x="76" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Socket.IO Client</text>
+
+    <rect x="142" y="84" width="102" height="28" rx="7" fill="#101C31" stroke="#1E293B"/>
+    <text x="193" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Speech-to-Text</text>
+
+    <rect x="254" y="84" width="100" height="28" rx="7" fill="#101C31" stroke="#1E293B"/>
+    <text x="304" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Geolocation</text>
+
+    <rect x="364" y="84" width="150" height="28" rx="7" fill="#101C31" stroke="#1E293B"/>
+    <text x="439" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Cursor-Safe Formatters</text>
+
+    <text x="20" y="135" class="font-sans" font-size="12" fill="#94A3B8">Used in: <tspan fill="#CBD5E1">indian_input_formatter, scribble, farmer_ai, JGS</tspan></text>
+  </g>
+
+  <!-- PILLAR 2: Native Android -->
+  <g transform="translate(620, 94)">
+    <rect x="0" y="0" width="536" height="152" rx="14" fill="#0C1B1A" stroke="#115E59" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="152" rx="2.5" fill="#34D399"/>
+    <circle class="glow-dot" cx="26" cy="26" r="5" fill="#34D399"/>
+    <text x="40" y="30" class="font-mono" font-size="12" font-weight="700" fill="#34D399" letter-spacing="0.8">02  NATIVE ANDROID ENGINEERING</text>
+    <text x="516" y="30" text-anchor="end" class="font-mono" font-size="11" fill="#64748B">Compose + Kotlin</text>
+
+    <!-- Chips Row 1 -->
+    <rect x="20" y="48" width="84" height="28" rx="7" fill="#102924" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="62" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Kotlin</text>
+
+    <rect x="114" y="48" width="136" height="28" rx="7" fill="#102924" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="182" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Jetpack Compose</text>
+
+    <rect x="260" y="48" width="96" height="28" rx="7" fill="#102924" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="308" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Material 3</text>
+
+    <rect x="366" y="48" width="76" height="28" rx="7" fill="#102924" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="404" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Java</text>
+
+    <rect x="452" y="48" width="64" height="28" rx="7" fill="#102924" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="484" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">C / C++</text>
+
+    <!-- Chips Row 2 -->
+    <rect x="20" y="84" width="96" height="28" rx="7" fill="#0F211E" stroke="#1E293B"/>
+    <text x="68" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Retrofit</text>
+
+    <rect x="126" y="84" width="84" height="28" rx="7" fill="#0F211E" stroke="#1E293B"/>
+    <text x="168" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Glide</text>
+
+    <rect x="220" y="84" width="144" height="28" rx="7" fill="#0F211E" stroke="#1E293B"/>
+    <text x="292" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">GPS / SMS / Camera</text>
+
+    <rect x="374" y="84" width="142" height="28" rx="7" fill="#0F211E" stroke="#1E293B"/>
+    <text x="445" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Gradle Kotlin DSL</text>
+
+    <text x="20" y="135" class="font-sans" font-size="12" fill="#94A3B8">Used in: <tspan fill="#CBD5E1">FlimX, AIBuddy, Veerangana, WeatherApp, Bank</tspan></text>
+  </g>
+
+  <!-- PILLAR 3: Full-Stack Web & Backends -->
+  <g transform="translate(44, 274)">
+    <rect x="0" y="0" width="536" height="152" rx="14" fill="#111428" stroke="#3730A3" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="152" rx="2.5" fill="#818CF8"/>
+    <circle class="glow-dot" cx="26" cy="26" r="5" fill="#818CF8"/>
+    <text x="40" y="30" class="font-mono" font-size="12" font-weight="700" fill="#818CF8" letter-spacing="0.8">03  FULL-STACK WEB &amp; REAL-TIME</text>
+    <text x="516" y="30" text-anchor="end" class="font-mono" font-size="11" fill="#64748B">Frontend + Node</text>
+
+    <!-- Chips Row 1 -->
+    <rect x="20" y="48" width="90" height="28" rx="7" fill="#1B1F3B" stroke="#6366F1" stroke-opacity="0.45"/>
+    <text x="65" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">React 19</text>
+
+    <rect x="120" y="48" width="102" height="28" rx="7" fill="#1B1F3B" stroke="#6366F1" stroke-opacity="0.45"/>
+    <text x="171" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">TypeScript</text>
+
+    <rect x="232" y="48" width="84" height="28" rx="7" fill="#1B1F3B" stroke="#6366F1" stroke-opacity="0.45"/>
+    <text x="274" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Next.js</text>
+
+    <rect x="326" y="48" width="86" height="28" rx="7" fill="#1B1F3B" stroke="#6366F1" stroke-opacity="0.45"/>
+    <text x="369" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Node.js</text>
+
+    <rect x="422" y="48" width="94" height="28" rx="7" fill="#1B1F3B" stroke="#6366F1" stroke-opacity="0.45"/>
+    <text x="469" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Express 5</text>
+
+    <!-- Chips Row 2 -->
+    <rect x="20" y="84" width="96" height="28" rx="7" fill="#161930" stroke="#1E293B"/>
+    <text x="68" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Socket.IO</text>
+
+    <rect x="126" y="84" width="128" height="28" rx="7" fill="#161930" stroke="#1E293B"/>
+    <text x="190" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Tailwind / shadcn</text>
+
+    <rect x="264" y="84" width="118" height="28" rx="7" fill="#161930" stroke="#1E293B"/>
+    <text x="323" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">JWT / Helmet / Joi</text>
+
+    <rect x="392" y="84" width="124" height="28" rx="7" fill="#161930" stroke="#1E293B"/>
+    <text x="454" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Razorpay + Vite</text>
+
+    <text x="20" y="135" class="font-sans" font-size="12" fill="#94A3B8">Used in: <tspan fill="#CBD5E1">Trovia, TrustFiRemote, Backend_for_ThePersona</tspan></text>
+  </g>
+
+  <!-- PILLAR 4: AI, Web3, Cloud & Data -->
+  <g transform="translate(620, 274)">
+    <rect x="0" y="0" width="536" height="152" rx="14" fill="#181410" stroke="#78350F" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="152" rx="2.5" fill="#FBBF24"/>
+    <circle class="glow-dot" cx="26" cy="26" r="5" fill="#FBBF24"/>
+    <text x="40" y="30" class="font-mono" font-size="12" font-weight="700" fill="#FBBF24" letter-spacing="0.8">04  AI, WEB3, CLOUD &amp; DATA</text>
+    <text x="516" y="30" text-anchor="end" class="font-mono" font-size="11" fill="#64748B">Intelligence + Infra</text>
+
+    <!-- Chips Row 1 -->
+    <rect x="20" y="48" width="98" height="28" rx="7" fill="#2A2012" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="69" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Gemini API</text>
+
+    <rect x="128" y="48" width="84" height="28" rx="7" fill="#2A2012" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="170" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Python</text>
+
+    <rect x="222" y="48" width="84" height="28" rx="7" fill="#2A2012" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="264" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Solidity</text>
+
+    <rect x="316" y="48" width="92" height="28" rx="7" fill="#2A2012" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="362" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">ethers.js</text>
+
+    <rect x="418" y="48" width="98" height="28" rx="7" fill="#2A2012" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="467" y="66" text-anchor="middle" class="font-sans" font-size="12" font-weight="600" fill="#E2E8F0">Firebase</text>
+
+    <!-- Chips Row 2 -->
+    <rect x="20" y="84" width="98" height="28" rx="7" fill="#211A11" stroke="#1E293B"/>
+    <text x="69" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">MongoDB</text>
+
+    <rect x="128" y="84" width="126" height="28" rx="7" fill="#211A11" stroke="#1E293B"/>
+    <text x="191" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">PostgreSQL / SQL</text>
+
+    <rect x="264" y="84" width="124" height="28" rx="7" fill="#211A11" stroke="#1E293B"/>
+    <text x="326" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Streamlit / ML</text>
+
+    <rect x="398" y="84" width="118" height="28" rx="7" fill="#211A11" stroke="#1E293B"/>
+    <text x="457" y="102" text-anchor="middle" class="font-sans" font-size="11.5" fill="#94A3B8">Vercel &amp; AWS</text>
+
+    <text x="20" y="135" class="font-sans" font-size="12" fill="#94A3B8">Used in: <tspan fill="#CBD5E1">TrustFiRemote, house_price_prediction, healthcare</tspan></text>
+  </g>
+</svg>
